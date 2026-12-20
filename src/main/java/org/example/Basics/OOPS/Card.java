@@ -1,6 +1,6 @@
 package org.example.Basics.OOPS;
 
-public abstract class Card {
+public abstract class Card implements PaymentMethod{
     private String cardNo;
     private String userName;
 
@@ -16,6 +16,4 @@ public abstract class Card {
     public String getUsername() {
         return userName;
     }
-
-    public abstract void pay();
 }
