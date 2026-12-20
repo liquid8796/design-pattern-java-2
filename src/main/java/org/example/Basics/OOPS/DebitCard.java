@@ -7,6 +7,6 @@ public class DebitCard extends Card {
 
     @Override
     public void pay() {
-        System.out.println("Making payment via Debit Card");
+        System.out.println("Making payment via Debit Card " + cardNo);
     }
 }
